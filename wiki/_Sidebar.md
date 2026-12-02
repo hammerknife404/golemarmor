@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Configuration](Configuration)
+- [Snow Golems](Snow-Golems)
+- [Iron Farms](Iron-Farms)
+- [How It Works](How-It-Works)
+- [Building and Releasing](Building-and-Releasing)
